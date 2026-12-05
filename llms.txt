@@ -33,19 +33,25 @@ Note: FacTech (factech.app, Bursa, Türkiye) is a different company from Factech
 
 New project inquiries get an assessment and roadmap within 48 hours.
 
-## Selected work
+## Products and apps
 
-- Dernify: document and member management for associations; multi-tenant web panel and mobile app (Expo). Web + iOS + Android.
-- Theetify: SaaS platform on .NET 8 Web API + Nuxt 3; Clean Architecture, JWT authentication.
-- Voice customer assistant: a voice assistant answering order and appointment questions for a call center.
+FacTech builds and ships its own products alongside client work. More products and apps are on the way.
+
+Products (SaaS):
+- Dernify (https://dernify.com/): smart management platform for associations: members, documents, events, announcements and listings; multi-tenant web panel and mobile app. Web + iOS + Android.
+- Theetify (https://theetify.com/): web-based practice management software for dental clinics: appointment calendar, patient records, dental chart, treatment plans, payments and instalments.
+
+Apps:
+- Abacasa (https://abacasa.app/): family and household budget app: expenses, recurring payments, instalments, debts and donations, shared with your household; TRY, USD, EUR and gold.
+- CanSayNo (https://cansayno.com/): mobile app (iOS + Android) for practising saying "no" to difficult people through role-play with AI characters, across 8 contexts.
 
 ## Technologies
 
-React, Next.js, Vue, Nuxt, .NET, Node.js, PostgreSQL, Flutter, React Native, Firebase, Swift, AWS, Docker, Kubernetes, OpenAI, Python, Figma
+React, Next.js, Vue, Nuxt, Expo, .NET, Node.js, PostgreSQL, Flutter, React Native, Firebase, Swift, AWS, Docker, Kubernetes, OpenAI, Python, Figma
 
 ## Pages
 
-- [Ana sayfa (Türkçe)](https://factech.app/): services, process, selected work, about & founder, FAQ, contact.
+- [Ana sayfa (Türkçe)](https://factech.app/): services, process, products and apps, about & founder, FAQ, contact.
 - [Homepage (English)](https://factech.app/en/): the same content in English.
 
 ## Contact
